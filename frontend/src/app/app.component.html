@@ -1,0 +1,11 @@
+<mat-toolbar color="primary" class="app-toolbar">
+  <mat-icon class="toolbar-icon">business</mat-icon>
+  <span>{{ title }}</span>
+</mat-toolbar>
+
+<div class="app-container">
+  <div class="content-wrapper">
+    <app-candidate-form (candidatesAdded)="onCandidatesAdded()"></app-candidate-form>
+    <app-candidate-table></app-candidate-table>
+  </div>
+</div>
